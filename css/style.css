@@ -1,0 +1,267 @@
+/* ========== VARIABLES DE TEMA ========== */
+:root {
+  /* Tema oscuro (principal) */
+  --bg: #121212;
+  --text: #e0e0e0;
+  --bg-section: #1e1e1e;
+  --border: #333;
+  --link: #aaaaff;
+  --intro-bg: #1c1c1c;
+  --servicio-bg: #1a1a1a;
+  --servicio-border: #2a2a2a;
+  --precio-bg: #2b2a18;
+  --precio-border: #6b5c00;
+  --precio-text: #f0e68c;
+  --header-border: #333;
+  --footer-border: #333;
+  --button-border: #555;
+  --button-hover: #777;
+  --placeholder-bg: #2a2a2a;
+  --placeholder-text: #666;
+  --toggle-btn-bg: #333;
+  --toggle-btn-text: #ccc;
+}
+
+/* Tema claro (se activa con clase en el body) */
+body.light-mode {
+  --bg: #fafaf8;
+  --text: #1a1a1a;
+  --bg-section: #ffffff;
+  --border: #e6e6e0;
+  --link: #1a1a1a;
+  --intro-bg: #f3f3ef;
+  --servicio-bg: #ffffff;
+  --servicio-border: #e6e6e0;
+  --precio-bg: #fffbe6;
+  --precio-border: #e6c800;
+  --precio-text: #1a1a1a;
+  --header-border: #ddd;
+  --footer-border: #ddd;
+  --button-border: #ccc;
+  --button-hover: #999;
+  --placeholder-bg: #e8e8e0;
+  --placeholder-text: #999;
+  --toggle-btn-bg: #e0e0e0;
+  --toggle-btn-text: #333;
+}
+
+/* ========== RESET BÁSICO ========== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--bg);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1.2rem 3rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* ========== TIPOGRAFÍA ========== */
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+h1 { font-size: 2rem; }
+h2 { font-size: 1.35rem; margin-top: 2.5rem; }
+h3 { font-size: 1.1rem; margin-top: 1.2rem; }
+
+p { margin-bottom: 0.9rem; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--button-hover); }
+
+/* ========== HEADER ========== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1.5px solid var(--header-border);
+  gap: 0.8rem;
+}
+.logo {
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+  color: var(--text);
+}
+.nav { display: flex; gap: 1.5rem; }
+.nav a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--text);
+  opacity: 0.8;
+}
+.nav a:hover { opacity: 1; }
+
+/* Botón de cambio de tema */
+.theme-toggle {
+  background: var(--toggle-btn-bg);
+  color: var(--toggle-btn-text);
+  border: 1px solid var(--button-border);
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.theme-toggle:hover {
+  border-color: var(--button-hover);
+}
+
+/* Menú móvil */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--button-border);
+  padding: 0.3rem 0.7rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 3px;
+  color: var(--text);
+}
+
+/* ========== SECCIONES ========== */
+.intro {
+  background: var(--intro-bg);
+  padding: 1.8rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+}
+.intro p { max-width: 600px; }
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.servicio {
+  background: var(--servicio-bg);
+  border: 1px solid var(--servicio-border);
+  padding: 1.3rem;
+  border-radius: 3px;
+}
+.servicio h3 { margin-top: 0; }
+
+.precio-nota {
+  font-size: 0.9rem;
+  color: var(--precio-text);
+  margin-top: 1.2rem;
+  padding: 0.8rem;
+  background: var(--precio-bg);
+  border-left: 3px solid var(--precio-border);
+  border-radius: 2px;
+}
+
+/* ========== PROYECTOS ========== */
+.proyecto {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+.proyecto-img {
+  width: 280px;
+  height: 180px;
+  background: var(--placeholder-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--placeholder-text);
+  font-size: 0.85rem;
+  border-radius: 2px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.proyecto-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.proyecto-info h3 { margin-top: 0; }
+.proyecto-info .tags {
+  font-size: 0.8rem;
+  color: #888;
+  margin-bottom: 0.4rem;
+}
+
+/* ========== SOBRE MÍ ========== */
+.sobre-mi {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.foto-cara {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: var(--placeholder-bg);
+  flex-shrink: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--placeholder-text);
+}
+.foto-cara img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ========== CONTACTO ========== */
+.contacto-links {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.contacto-links a {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1.5px solid var(--footer-border);
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 600px) {
+  body { padding: 1rem 0.8rem 2rem; }
+  h1 { font-size: 1.6rem; }
+  .menu-toggle { display: block; }
+  .nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.3rem;
+    margin-top: 0.5rem;
+  }
+  .nav.open { display: flex; }
+  .header { align-items: flex-start; }
+  .proyecto-img { width: 100%; height: 200px; }
+  .foto-cara { width: 100px; height: 100px; }
+  .theme-toggle {
+    margin-left: auto;
+  }
+}
