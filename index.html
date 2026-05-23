@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Webs que funcionan — Héctor Jarque</title>
+  <title>Web Portfolio — Héctor Jarque</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<!-- ========== HEADER ========== -->
 <header class="header">
   <a href="/" class="logo">
     <img src="img/JarqueBusiness.png" alt="Héctor Jarque" class="logo-icon" width="36" height="36">
@@ -17,168 +16,144 @@
   </a>
 
   <div class="header-actions">
-    <button class="lang-toggle" id="langToggle" aria-label="Cambiar idioma">
-      <span id="langEmoji">🇪🇸</span>
+    <button class="lang-toggle" id="langToggle">
+      <span id="langEmoji"></span>
     </button>
 
-    <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+    <button class="theme-toggle" id="themeToggle">
       <i class="fa-solid fa-moon"></i>
     </button>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+    <button class="menu-toggle" id="menuToggle">
       <i class="fa-solid fa-bars"></i>
     </button>
   </div>
 
   <nav class="nav" id="nav">
-    <a href="#que-hago" data-i18n="nav1">Qué hago</a>
-    <a href="#sobre-mi" data-i18n="nav2">Sobre mí</a>
-    <a href="#proyectos" data-i18n="nav3">Proyectos</a>
-    <a href="#contacto" data-i18n="nav4">Contacto</a>
+    <a href="#que-hago" data-i18n="nav1"></a>
+    <a href="#sobre-mi" data-i18n="nav2"></a>
+    <a href="#proyectos" data-i18n="nav3"></a>
+    <a href="#contacto" data-i18n="nav4"></a>
   </nav>
 </header>
 
-<!-- ========== INTRO ========== -->
 <section class="intro">
-  <h1 data-i18n="introH1">Hago webs rápidas, claras y fáciles de usar</h1>
-  <p data-i18n="introP1">
-    Sin cosas innecesarias, sin webs lentas y sin complicarte la vida.
-  </p>
-  <p data-i18n="introP2">
-    Dependiendo de lo que necesites, puedo hacer desde una web sencilla hasta una más interactiva con formularios, buscadores o funciones más avanzadas.
-  </p>
-  <p data-i18n="introP3">
-    <strong>No gestiono dominios ni hosting de serie</strong>, pero si no quieres líos puedo encargarme yo y sumarlo al presupuesto. Lo hablamos y ya está.
-  </p>
+  <div class="intro-contenido">
+    <div class="intro-texto">
+      <h1 data-i18n="introH1"></h1>
+      <p data-i18n="introP1"></p>
+      <p data-i18n="introP2"></p>
+      <p data-i18n="introP3"></p>
+    </div>
+    <div class="intro-aviso">
+      <p>
+        <i class="fa-solid fa-circle-info"></i>
+        <span data-i18n="avisoTitulo"></span><br>
+        <br>
+        <span data-i18n="avisoTexto"></span>
+      </p>
+    </div>
+  </div>
 </section>
 
-<!-- ========== QUÉ HAGO ========== -->
 <section id="que-hago" class="seccion">
-  <h2><span data-i18n="serviciosTitulo">Tipos de web que hago</span></h2>
+  <h2><span data-i18n="serviciosTitulo"></span></h2>
   <div class="servicios-grid">
     <div class="servicio">
-      <h3 data-i18n="serv1Titulo">Web estática</h3>
-      <p data-i18n="serv1Desc">
-        Página web sencilla y rápida, hecha a medida y sin complicaciones. Sin sistemas difíciles de usar, sin mantenimiento constante. Ideal para presencia online clara y profesional.
-      </p>
-      <p><strong data-i18n="serv1Carga">Carga instantánea.</strong> <span data-i18n="serv1Aloja">Se aloja en cualquier sitio. No hay nada que romper.</span></p>
+      <h3 data-i18n="serv1Titulo"></h3>
+      <p data-i18n="serv1Desc"></p>
+      <p><strong data-i18n="serv1Carga"></strong> <span data-i18n="serv1Aloja"></span></p>
     </div>
 
     <div class="servicio">
-      <h3 data-i18n="serv2Titulo">Web dinámica</h3>
-      <p data-i18n="serv2Desc">
-        Aquí ya hablamos de una web más interactiva: filtros, buscadores, contenido que cambia al instante, formularios inteligentes y conexiones con APIs.
-      </p>
-      <p data-i18n="serv2Hace">Para cuando necesitas que la web <em>haga</em> algo más que mostrar información.</p>
+      <h3 data-i18n="serv2Titulo"></h3>
+      <p data-i18n="serv2Desc"></p>
+      <p data-i18n="serv2Hace"></p>
     </div>
 
     <div class="servicio">
-      <h3 data-i18n="serv3Titulo">Web híbrida</h3>
-      <p data-i18n="serv3Desc">
-        Una parte visible para clientes y otra privada para gestionar contenido. Formularios que guardan datos, paneles sencillos para editar textos o imágenes sin tocar código.
-      </p>
-      <p data-i18n="serv3Crecimiento">Todo pensado para que la web vaya rápida, sea segura y pueda crecer en el futuro si lo necesitas.</p>
+      <h3 data-i18n="serv3Titulo"></h3>
+      <p data-i18n="serv3Desc"></p>
+      <p data-i18n="serv3Crecimiento"></p>
     </div>
   </div>
 
   <div class="precio-nota">
-    <strong data-i18n="precioTitulo">Sobre precios:</strong> <span data-i18n="precioTexto">Cada proyecto es distinto, así que los precios se hablan sin compromiso. Dependiendo de lo que necesites, ajustamos el presupuesto. No tengo problema en discutir cambios o rebajas si el trabajo lo permite.</span>
+    <strong data-i18n="precioTitulo"></strong> <span data-i18n="precioTexto"></span>
   </div>
 </section>
 
-<!-- ========== SOBRE MÍ ========== -->
 <section id="sobre-mi" class="seccion">
-  <h2><i class="fa-solid fa-user"></i> <span data-i18n="sobreMiTitulo">Quién está detrás de esto</span></h2>
-  <div class="sobre-mi">
+  <h2><i class="fa-solid fa-user"></i> <span data-i18n="sobreMiTitulo"></span></h2>
+
+  <div class="sobre-mi-top">
     <div class="foto-cara">
-      <!-- PONER IMAGEN: tu foto real de cara -->
-      <span>PONER IMAGEN</span>
+      <img src="img/Yo.png" alt="Héctor Jarque">
     </div>
-    <div>
-      <p data-i18n="sobreMiP1">
-        Me llamo <strong>Héctor Jarque</strong>. No vengo de agencia ni de bootcamp milagroso. Aprendí haciendo cosas, rompiéndolas y arreglándolas.
-      </p>
-      <p data-i18n="sobreMiP2">
-        Empecé sin entender nada y poco a poco me fui formando hasta poder crear las webs y proyectos que hago hoy en día. Por eso intento trabajar de una forma cercana y sencilla, explicando las cosas sin tecnicismos y ayudando a personas o pequeños negocios que simplemente necesitan una web funcional, profesional y fácil de mantener.
-      </p>
-      <p data-i18n="sobreMiP3">
-        No te voy a soltar jerga para impresionar. Si algo no se puede hacer, te lo digo. Si se puede, pero es mala idea, también.
-      </p>
-      <p data-i18n="sobreMiP4">
-        Vivo en <strong>Valencia</strong>. Trabajo en remoto sin problema, y si estás cerca podemos tomar un café y vemos lo que necesitas en persona.
-      </p>
+    <div class="sobre-mi-datos">
+      <p data-i18n="sobreMiP1"></p>
+      <p data-i18n="sobreMiP4"></p>
     </div>
+  </div>
+
+  <div class="sobre-mi-texto">
+    <p data-i18n="sobreMiP2"></p>
+    <p data-i18n="sobreMiP3"></p>
   </div>
 </section>
 
-<!-- ========== PROYECTOS ========== -->
 <section id="proyectos" class="seccion">
-  <h2><i class="fa-solid fa-folder-open"></i> <span data-i18n="proyectosTitulo">Algunas cosas que he hecho</span></h2>
+  <h2><i class="fa-solid fa-folder-open"></i> <span data-i18n="proyectosTitulo"></span></h2>
+
   <div class="proyectos-grid">
-    <!-- Proyecto 1 -->
-    <a href="#" class="proyecto-card" target="_blank" rel="noopener">
+    <a class="proyecto-card" id="proyectoPortfolio" rel="noopener">
       <div class="proyecto-img">
-        <!-- PONER IMAGEN: captura del proyecto 1 -->
-        <span>PONER IMAGEN</span>
+        <img src="img/Portfolio.png" alt="This website">
       </div>
       <div class="proyecto-body">
-        <span class="tags">Web estática · HTML + CSS + JS</span>
-        <h3>Web para [nombre del negocio]</h3>
-        <p>Una landing de 4 secciones para un negocio local, pensada para móvil y gente mayor.</p>
+        <span class="tags" data-i18n="tagEstatica"></span>
+        <h3 data-i18n="proy1Titulo"></h3>
+        <p data-i18n="proy1Desc"></p>
       </div>
     </a>
 
-    <!-- Proyecto 2 -->
-    <a href="#" class="proyecto-card" target="_blank" rel="noopener">
+    <a href="https://hectorjarque.github.io/Isaac-Achievement-Tracker/"
+       class="proyecto-card"
+       id="proyectoIsaac"
+       target="_blank"
+       rel="noopener">
       <div class="proyecto-img">
-        <!-- PONER IMAGEN: captura del proyecto 2 -->
-        <span>PONER IMAGEN</span>
+        <img src="img/Isaac.png" alt="Isaac Achiever">
       </div>
       <div class="proyecto-body">
-        <span class="tags">Web dinámica · JS + API</span>
-        <h3>Buscador interactivo</h3>
-        <p>Buscador en tiempo real con filtros y resultados sin recargar, conectado a una API externa.</p>
-      </div>
-    </a>
-
-    <!-- Proyecto 3 -->
-    <a href="#" class="proyecto-card" target="_blank" rel="noopener">
-      <div class="proyecto-img">
-        <!-- PONER IMAGEN: captura del proyecto 3 -->
-        <span>PONER IMAGEN</span>
-      </div>
-      <div class="proyecto-body">
-        <span class="tags">Web híbrida</span>
-        <h3>Web con panel privado</h3>
-        <p>Corporativa con panel para editar fotos y textos sin tocar código. Backend ligero.</p>
+        <span class="tags" data-i18n="tagDinamica"></span>
+        <h3 data-i18n="proy2Titulo"></h3>
+        <p data-i18n="proy2Desc"></p>
       </div>
     </a>
   </div>
+
+  <div class="experiencia-card">
+    <div class="experiencia-body">
+      <span class="tags"><i class="fa-solid fa-building"></i> <span data-i18n="expTag"></span></span>
+      <h3 data-i18n="expTitulo"></h3>
+      <p data-i18n="expDesc"></p>
+    </div>
+  </div>
 </section>
 
-<!-- ========== CONTACTO ========== -->
 <section id="contacto" class="seccion">
-  <h2><i class="fa-solid fa-envelope"></i> <span data-i18n="contactoTitulo">Hablamos</span></h2>
+  <h2><i class="fa-solid fa-envelope"></i> <span data-i18n="contactoTitulo"></span></h2>
   <div class="contacto-grid">
     <div class="contacto-texto">
-      <p data-i18n="contactoP1">
-        Lo mejor es que me escribas un correo contándome qué tienes en mente.
-      </p>
-      <p data-i18n="contactoP2">
-        Si ya tienes una web, pásamela y le echo un vistazo. Si todavía no tienes nada, cuéntame más o menos qué te gustaría y puedo prepararte un diseño simple inicial para que te hagas una idea.
-      </p>
-      <p data-i18n="contactoP3">
-        No hace falta saber de tecnología ni tenerlo todo claro. Le damos forma juntos.
-      </p>
+      <p data-i18n="contactoP1"></p>
+      <p data-i18n="contactoP2"></p>
+      <p data-i18n="contactoP3"></p>
     </div>
-    <div class="contacto-form">
-      <form id="emailForm" action="mailto:jarquebusiness@gmail.com" method="get" enctype="text/plain">
-        <input type="text" name="nombre" placeholder="Tu nombre" required>
-        <input type="email" name="email" placeholder="Tu correo" required>
-        <textarea name="mensaje" rows="4" placeholder="Cuéntame tu idea..." required></textarea>
-        <button type="submit" class="btn-enviar"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
-      </form>
-      <p class="form-info">Se abrirá tu cliente de correo. Sin base de datos, directo.</p>
+    <div class="contacto-email">
+      <span class="email-texto-plano">
+        <i class="fa-solid fa-envelope"></i> jarquebusiness@gmail.com
+      </span>
     </div>
   </div>
 </section>
@@ -187,6 +162,13 @@
   <p class="footer-left">Héctor Jarque — <span id="year"></span></p>
   <p class="footer-right">A Kallik Project</p>
 </footer>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <p id="modalMensaje"></p>
+    <div class="modal-botones" id="modalBotones"></div>
+  </div>
+</div>
 
 <script src="js/app.js"></script>
 </body>
