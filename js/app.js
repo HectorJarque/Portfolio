@@ -64,7 +64,9 @@
       modalContinuar: '¿Quieres continuar?',
       modalCerrar: 'Cerrar',
       modalSi: 'Sí',
-      modalNo: 'No'
+      modalNo: 'No',
+      contactoGitHub: 'Más proyectos en GitHub',
+      contactoLinkedIn: 'LinkedIn',
     }, en: {
       nav1: 'What I do',
       nav2: 'About me',
@@ -113,7 +115,9 @@
       modalContinuar: 'Do you want to continue?',
       modalCerrar: 'Close',
       modalSi: 'Yes',
-      modalNo: 'No'
+      modalNo: 'No',
+      contactoGitHub: 'More projects on GitHub',
+      contactoLinkedIn: 'LinkedIn',
     }
   };
 

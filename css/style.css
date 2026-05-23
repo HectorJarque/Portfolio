@@ -445,25 +445,29 @@ a:hover {
   max-width: 500px;
 }
 
-.contacto-email {
+.contacto-links-col {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
   justify-content: center;
 }
 
-.email-texto-plano {
-  font-size: 1.2rem;
+.contacto-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.1rem;
   font-weight: 500;
   color: var(--text);
   background: var(--servicio-bg);
   border: 1px solid var(--servicio-border);
-  padding: 1rem 2rem;
+  padding: 0.8rem 1.5rem;
   border-radius: 6px;
   box-shadow: var(--shadow);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  user-select: text;
+  text-decoration: none;
+  transition: border-color 0.2s;
+  white-space: nowrap;
 }
 
 .footer {
@@ -594,9 +598,8 @@ a:hover {
   .contacto-grid {
     grid-template-columns: 1fr;
   }
-
-  .contacto-email {
-    justify-content: flex-start;
+  .contacto-links-col {
+    align-items: flex-start;
   }
 
   .footer {
